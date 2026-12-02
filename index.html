@@ -1,1 +1,243 @@
 
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Para Cristina ❤️</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Georgia, serif;
+  background: #f9f0ed;
+  color: #694b50;
+  text-align: center;
+}
+
+.portada {
+  min-height: 100vh;
+  padding: 75px 22px 45px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(160deg, #f8e6e5, #fff8f2, #f3d9d8);
+}
+
+.fecha {
+  letter-spacing: 4px;
+  font-size: 12px;
+  color: #a77a7d;
+}
+
+h1 {
+  font-size: 48px;
+  font-weight: normal;
+  margin: 25px 0 10px;
+}
+
+.subtitulo {
+  font-size: 17px;
+  line-height: 1.7;
+  max-width: 310px;
+}
+
+.corazon {
+  font-size: 65px;
+  margin: 25px;
+  animation: latido 1.3s infinite;
+}
+
+@keyframes latido {
+  50% { transform: scale(1.18); }
+}
+
+.boton {
+  border: none;
+  background: #a86e77;
+  color: white;
+  padding: 16px 27px;
+  border-radius: 30px;
+  font-size: 15px;
+  margin-top: 20px;
+  cursor: pointer;
+}
+
+.seccion {
+  padding: 65px 25px;
+}
+
+h2 {
+  font-size: 28px;
+  font-weight: normal;
+}
+
+.contador {
+  font-size: 25px;
+  color: #a86e77;
+  margin: 25px 0;
+}
+
+.carta {
+  display: none;
+  max-width: 420px;
+  margin: 25px auto;
+  padding: 28px;
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 5px 25px #a77a7d20;
+  text-align: left;
+  line-height: 1.9;
+  font-size: 16px;
+}
+
+.sorpresa {
+  background: #f2dfdc;
+  padding: 65px 25px;
+}
+
+footer {
+  padding: 30px;
+  font-size: 13px;
+  color: #a77a7d;
+}
+</style>
+</head>
+
+<body>
+
+<section class="portada">
+  <div class="fecha">07 · 12 · 2024</div>
+
+  <h1>Para Cristina</h1>
+
+  <p class="subtitulo">
+    Dos cacahuetes, un destino...
+    y una historia que no cambiaría por nada.
+  </p>
+
+  <div class="corazon">❤️</div>
+
+  <p>Hay personas que hacen que todo sea más bonito.</p>
+
+  <button class="boton"
+  onclick="document.getElementById('historia').scrollIntoView({behavior:'smooth'})">
+    Descubre nuestra historia
+  </button>
+</section>
+
+<section class="seccion" id="historia">
+  <h2>Nuestra historia</h2>
+
+  <p>
+    Desde aquel 7 de diciembre de 2024,
+    mi vida tiene una persona especial con
+    la que compartir cada aventura.
+  </p>
+
+  <div class="contador" id="contador"></div>
+  <p>Y todavía nos quedan muchísimos recuerdos por crear. ❤️</p>
+</section>
+
+<section class="seccion" style="background:#fffaf7">
+  <h2>Unas palabras para ti</h2>
+
+  <p>Hay algo que quiero que leas...</p>
+
+  <button class="boton" onclick="abrirCarta()">
+    Abrir mi carta 💌
+  </button>
+
+  <div class="carta" id="carta">
+    Mi Cristina:
+
+    <br><br>
+
+    No sé si existen las casualidades,
+    pero qué suerte la mía que nuestros
+    caminos se cruzaran.
+
+    <br><br>
+
+    Gracias por cada sonrisa, cada abrazo,
+    cada aventura y cada momento a tu lado.
+
+    Gracias por ser tú, por hacerme feliz
+    y por convertir los días normales
+    en recuerdos especiales.
+
+    <br><br>
+
+    No necesito que todos los días sean
+    perfectos, solo quiero seguir viviéndolos
+    contigo.
+
+    <br><br>
+
+    Quiero seguir viajando contigo,
+    riéndonos juntos, cumpliendo sueños
+    y construyendo nuestra historia.
+
+    <br><br>
+
+    Te quiero muchísimo.
+
+    <br><br>
+
+    Siempre tu cacahuete. ❤️
+  </div>
+</section>
+
+<section class="sorpresa">
+  <h2>Y una última cosa...</h2>
+
+  <p>
+    Si tuviera que volver a elegir,
+    volvería a elegirte a ti.
+  </p>
+
+  <div class="corazon">❤️</div>
+
+  <h2>Felices dos años, Cristina</h2>
+
+  <p>Por nosotros y por todo lo que nos queda.</p>
+</section>
+
+<footer>
+  Hecho con todo mi amor ❤️
+  <br>
+  Dos cacahuetes, un destino.
+</footer>
+
+<script>
+const inicio = new Date(2024, 11, 7);
+
+function actualizarContador() {
+  const ahora = new Date();
+  const dias = Math.floor(
+    (ahora - inicio) / (1000 * 60 * 60 * 24)
+  );
+
+  document.getElementById("contador").textContent =
+    dias >= 0
+    ? dias + " días juntos ❤️"
+    : "Nuestra historia está a punto de comenzar ❤️";
+}
+
+actualizarContador();
+
+function abrirCarta() {
+  const carta = document.getElementById("carta");
+  carta.style.display =
+    carta.style.display === "block" ? "none" : "block";
+}
+</script>
+
+</body>
+</html>
